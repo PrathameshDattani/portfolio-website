@@ -16,9 +16,9 @@ export const publications: Publication[] = [
   },
   {
     title: "Temperature Sensing in Organ Transport Bio-Refrigerators",
-    venue: "IEEE International Conference on Innovation in Computing, Data and Electronics · IEEE Xplore (to appear)",
+    venue: "IEEE International Conference on Innovation in Computing, Data and Electronics · IEEE Xplore",
     date: "2026",
-    link: "https://drive.google.com/file/d/1Mddk8K6T0xqiYwcENKHZErEvHq59gNOB/view?usp=sharing",
+    link: "https://ieeexplore.ieee.org/document/11826414",
   },
   {
     title: "MIGK: Image-Guided Cryptographic Key Derivation Framework",

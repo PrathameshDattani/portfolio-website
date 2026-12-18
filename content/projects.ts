@@ -14,7 +14,7 @@ export const projects: Project[] = [
     solution:
       "An edge-to-cloud IoT telemetry pipeline on a Raspberry Pi, streaming to MongoDB Atlas with offline SQLite buffering. Multi-point infrared sensors are polled in parallel over I2C and fused with Adaptive Kalman Filtering. Isolation Forest flags anomalies and ARIMA(2,1,2) forecasts thermal behaviour across payload inertias.",
     result:
-      "Core-temperature estimation error brought down to ±0.3 °C, with resilient real-time monitoring during transit. Accepted and presented at the IEEE International Conference on Innovation in Computing, Data and Electronics, to be published in IEEE Xplore.",
+      "Core-temperature estimation error brought down to ±0.3 °C, with resilient real-time monitoring during transit. Presented at the IEEE International Conference on Innovation in Computing, Data and Electronics and published in IEEE Xplore.",
     role: "Researcher & engineer",
     start: "2025-01",
     end: "2026-04",
@@ -27,7 +27,7 @@ export const projects: Project[] = [
     metrics: [
       { label: "Core temp. estimation error", value: 0.3, unit: "±°C" },
     ],
-    links: { paper: "https://drive.google.com/file/d/1Mddk8K6T0xqiYwcENKHZErEvHq59gNOB/view?usp=sharing" },
+    links: { paper: "https://ieeexplore.ieee.org/document/11826414" },
     circuitSeed: 7,
   },
   {

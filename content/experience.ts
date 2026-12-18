@@ -3,6 +3,18 @@ import type { Experience } from "./types";
 /** Newest first. `color` is an original livery colour for each team. */
 export const experience: Experience[] = [
   {
+    company: "Indian Institute of Technology, Patna",
+    role: "Research Intern",
+    seat: "Test & Reserve Driver",
+    start: "2026-12",
+    location: "Patna, India",
+    color: "#F97316",
+    results: [
+      "Research internship at IIT Patna, started December 2026.",
+    ],
+    stack: ["Research"],
+  },
+  {
     company: "Computer Society of India, DJSCE",
     role: "Mentor",
     seat: "Team Principal",

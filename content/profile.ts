@@ -19,7 +19,7 @@ export const profile: Profile = {
   bioShort:
     "I'm an Information Technology student at DJSCE, Mumbai, building applied AI and backend systems: recruitment platforms, AI-integrated CRMs, edge data agents, and research published with Springer and IEEE.",
   bioLong:
-    "I'm in my B.Tech in Information Technology at Dwarkadas J. Sanghvi College of Engineering, with Honors in DevOps and a CGPA of 9.49. Most of my work sits where machine learning meets production engineering: I like taking a model out of a notebook and turning it into a service that real people depend on.\n\nAs a Backend and Applied AI intern at T&M Services Consulting, I built an AI interview platform that cut manual screening time by 60%, a CV analyser trained on 80,000+ records, and containerised FastAPI microservices on GCP with sub-300 ms response times. At AIVision21 I built an AI-integrated CRM over 30,000+ records and an asynchronous extraction agent running across 30+ edge devices.\n\nAlongside industry work I do research: multimodal dementia detection, ML-driven statistical test selection, image-guided cryptographic key derivation and IoT telemetry for organ transport. Three of those papers have been accepted at Springer and IEEE conferences. Off the clock I mentor at the Computer Society of India chapter at DJSCE, where I was previously treasurer.",
+    "I'm in my B.Tech in Information Technology at Dwarkadas J. Sanghvi College of Engineering, with Honors in DevOps and a CGPA of 9.49. Most of my work sits where machine learning meets production engineering: I like taking a model out of a notebook and turning it into a service that real people depend on.\n\nAs a Backend and Applied AI intern at T&M Services Consulting, I built an AI interview platform that cut manual screening time by 60%, a CV analyser trained on 80,000+ records, and containerised FastAPI microservices on GCP with sub-300 ms response times. At AIVision21 I built an AI-integrated CRM over 30,000+ records and an asynchronous extraction agent running across 30+ edge devices.\n\nAlongside industry work I do research: multimodal dementia detection, ML-driven statistical test selection, image-guided cryptographic key derivation and IoT telemetry for organ transport. Three of those papers have been accepted at Springer and IEEE conferences, and the organ-transport work is now published in IEEE Xplore. Since December 2026 I've been a Research Intern at the Indian Institute of Technology, Patna. Off the clock I mentor at the Computer Society of India chapter at DJSCE, where I was previously treasurer.",
   stats: [
     { label: "Papers accepted", value: 3, f1Label: "Podiums" },
     { label: "Industry internships", value: 2, f1Label: "Test sessions" },
@@ -40,7 +40,8 @@ export const profile: Profile = {
     { year: "2025", title: "First test session", detail: "Backend and Applied AI Intern at T&M Services Consulting." },
     { year: "2025", title: "Into the paddock", detail: "Elected Treasurer of the Computer Society of India, DJSCE." },
     { year: "2026", title: "Second team", detail: "AI Development Intern at AIVision21." },
-    { year: "2026", title: "Published", detail: "Papers accepted at Springer LNNS and IEEE conferences." },
+    { year: "2026", title: "Published", detail: "Papers accepted at Springer LNNS and IEEE conferences; organ-transport paper published in IEEE Xplore." },
+    { year: "2026", title: "Research garage", detail: "Research Intern at the Indian Institute of Technology, Patna." },
   ],
   availability: "open",
   availabilityNote: "Open to internships, graduate roles from 2027, and research collaborations.",
